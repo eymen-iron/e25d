@@ -1,0 +1,73 @@
+{
+  "name": "e25d",
+  "version": "0.1.0",
+  "description": "Lightweight, framework-agnostic i18n library with TypeScript-first design",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    },
+    "./react": {
+      "import": "./dist/adapters/react.js",
+      "types": "./dist/adapters/react.d.ts"
+    },
+    "./vue": {
+      "import": "./dist/adapters/vue.js",
+      "types": "./dist/adapters/vue.d.ts"
+    },
+    "./vanilla": {
+      "import": "./dist/adapters/vanilla.js",
+      "types": "./dist/adapters/vanilla.d.ts"
+    },
+    "./server": {
+      "import": "./dist/server.js",
+      "types": "./dist/server.d.ts"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "prepare": "tsup",
+    "build": "tsup",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "i18n",
+    "internationalization",
+    "translation",
+    "typescript",
+    "react",
+    "vue",
+    "ssr"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/react": "^19.2.14",
+    "tsup": "^8.0.0",
+    "typescript": "^5.4.0",
+    "vitest": "^2.0.0"
+  },
+  "peerDependencies": {
+    "react": ">=18.0.0",
+    "vue": ">=3.0.0"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    },
+    "vue": {
+      "optional": true
+    }
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "esbuild"
+    ]
+  }
+}
