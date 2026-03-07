@@ -1,2 +1,36 @@
+# Dependencies
 node_modules
+
+# Build outputs
 dist
+*.tsbuildinfo
+
+# Framework caches
+.next
+.nuxt
+.svelte-kit
+.turbo
+
+# Lock files (examples)
+example/*/pnpm-lock.yaml
+example/*/package-lock.json
+example/*/yarn.lock
+
+# Editor & OS
+.vscode
+.idea
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.*
+
+# AI & tooling
+CLAUDE.md
+
+# Workspace
+pnpm-lock.yaml
+pnpm-workspace.yaml
